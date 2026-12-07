@@ -114,10 +114,10 @@ footer .foot-links a:hover{color:var(--turq-d)}
 .sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:8000;background:var(--choc);text-align:center;padding:14px 12px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
 .sticky-cta a{color:#fff;font-weight:700;text-decoration:none;font-size:15px}
 @media(max-width:768px){
-  .nav-links{display:none}
-  .hamburger{display:flex}
-  .sticky-cta{display:block}
-  body{padding-bottom:60px}
+ .nav-links{display:none}
+ .hamburger{display:flex}
+ .sticky-cta{display:block}
+ body{padding-bottom:60px}
 }
 .img-banner{margin:0 0 8px}
 .img-banner img{width:100%;height:auto;max-height:480px;object-fit:cover;display:block;border-radius:6px}
@@ -327,15 +327,15 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
 <div class="sticky-cta"><a href="tel:+17147508637">☎ Call Thousand Oaks Pro Plumbing Now: (714) 750-8637</a></div>
 <script>
 (function(){
-  var t=document.getElementById('mob-toggle'),d=document.getElementById('mob-drawer'),o=document.getElementById('mob-overlay'),c=document.getElementById('drawer-close');
-  if(!t||!d||!o)return;
-  function open(){d.removeAttribute('hidden');o.classList.add('visible');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Close navigation menu');document.documentElement.style.overflow='hidden';}
-  function close(){d.setAttribute('hidden','');o.classList.remove('visible');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open navigation menu');document.documentElement.style.overflow='';}
-  t.addEventListener('click',function(){t.getAttribute('aria-expanded')==='true'?close():open();});
-  if(c)c.addEventListener('click',close);
-  o.addEventListener('click',close);
-  d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+ var t=document.getElementById('mob-toggle'),d=document.getElementById('mob-drawer'),o=document.getElementById('mob-overlay'),c=document.getElementById('drawer-close');
+ if(!t||!d||!o)return;
+ function open(){d.removeAttribute('hidden');o.classList.add('visible');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Close navigation menu');document.documentElement.style.overflow='hidden';}
+ function close(){d.setAttribute('hidden','');o.classList.remove('visible');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open navigation menu');document.documentElement.style.overflow='';}
+ t.addEventListener('click',function(){t.getAttribute('aria-expanded')==='true'?close():open();});
+ if(c)c.addEventListener('click',close);
+ o.addEventListener('click',close);
+ d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
 </script>
 </body></html>

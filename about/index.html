@@ -115,10 +115,10 @@ footer .foot-links a:hover{color:var(--turq-d)}
 .sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:8000;background:var(--choc);text-align:center;padding:14px 12px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
 .sticky-cta a{color:#fff;font-weight:700;text-decoration:none;font-size:15px}
 @media(max-width:768px){
-  .nav-links{display:none}
-  .hamburger{display:flex}
-  .sticky-cta{display:block}
-  body{padding-bottom:60px}
+ .nav-links{display:none}
+ .hamburger{display:flex}
+ .sticky-cta{display:block}
+ body{padding-bottom:60px}
 }
 .img-banner{margin:0 0 8px}
 .img-banner img{width:100%;height:auto;max-height:480px;object-fit:cover;display:block;border-radius:6px}
@@ -282,7 +282,7 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
 <section class="hero has-hero"><img alt="Thousand Oaks Pro Plumbing service vehicle" class="hero-bg" decoding="async" fetchpriority="high" height="900" src="/images/about-team-or-truck.jpg" width="1200"/><div class="wrap" style="grid-template-columns:1fr">
 <div>
 <h1>About Thousand Oaks Pro Plumbing</h1>
-<p class="lead">A call-first plumbing service built around upfront pricing and real diagnostics, serving Thousand Oaks and the Conejo Valley.</p>
+<p class="lead">A call-first plumbing service built around Clear pricing and real diagnostics, serving Thousand Oaks and the Conejo Valley.</p>
 <div class="cta-row"><a class="btn" href="tel:+17147508637">☎ Call (714) 750-8637</a></div>
 </div>
 </div></section>
@@ -294,7 +294,7 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
 <p>Getting the diagnosis right the first time is slower at the start of a call and faster over the life of the repair, and that's the tradeoff we're built around.</p>
 <div class="pullquote" style="margin:32px -48px"><blockquote>Not sure this covers your situation? Just call - we'll tell you honestly.</blockquote><a class="btn choc" href="tel:+17147508637">☎ Call (714) 750-8637</a></div>
 <h2>Who We Work With</h2>
-<p>We serve homeowners across Thousand Oaks and the wider Conejo Valley, including Newbury Park, Westlake Village, Agoura Hills, Oak Park, Calabasas, Moorpark, Camarillo, and Simi Valley, and we work directly with property managers and commercial accounts on a work-order basis.</p><p>Whether it's a single-family home, a rental unit, or a small commercial property, the same standard applies: diagnose first, quote a flat price, and explain what's actually happening before any work starts.</p>
+<p>We serve homeowners across Thousand Oaks and the wider Conejo Valley, including Newbury Park, Westlake Village, Agoura Hills, Oak Park, Calabasas, Moorpark, Camarillo, and Simi Valley, and we work directly with property managers and commercial accounts on a work-order basis.</p><p>Whether it's a single-family home, a rental unit, or a small commercial property, the same standard applies: diagnose first, quote the price, and explain what's actually happening before any work starts.</p>
 <h2>What We Handle</h2>
 <p>From routine repairs - a running toilet, a slow drain, a dripping faucet - through to bigger diagnostic work like slab leak detection, sewer line camera inspections, and water heater replacement, we cover the full range of residential plumbing rather than specializing narrowly and referring everything else out. See our full list of services for the complete picture of what we handle.</p>
 <div class="pullquote" style="margin:32px -48px"><blockquote>Not sure this covers your situation? Just call - we'll tell you honestly.</blockquote><a class="btn choc" href="tel:+17147508637">☎ Call (714) 750-8637</a></div>
@@ -331,15 +331,15 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
 <div class="sticky-cta"><a href="tel:+17147508637">☎ Call Thousand Oaks Pro Plumbing Now: (714) 750-8637</a></div>
 <script>
 (function(){
-  var t=document.getElementById('mob-toggle'),d=document.getElementById('mob-drawer'),o=document.getElementById('mob-overlay'),c=document.getElementById('drawer-close');
-  if(!t||!d||!o)return;
-  function open(){d.removeAttribute('hidden');o.classList.add('visible');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Close navigation menu');document.documentElement.style.overflow='hidden';}
-  function close(){d.setAttribute('hidden','');o.classList.remove('visible');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open navigation menu');document.documentElement.style.overflow='';}
-  t.addEventListener('click',function(){t.getAttribute('aria-expanded')==='true'?close():open();});
-  if(c)c.addEventListener('click',close);
-  o.addEventListener('click',close);
-  d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+ var t=document.getElementById('mob-toggle'),d=document.getElementById('mob-drawer'),o=document.getElementById('mob-overlay'),c=document.getElementById('drawer-close');
+ if(!t||!d||!o)return;
+ function open(){d.removeAttribute('hidden');o.classList.add('visible');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Close navigation menu');document.documentElement.style.overflow='hidden';}
+ function close(){d.setAttribute('hidden','');o.classList.remove('visible');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open navigation menu');document.documentElement.style.overflow='';}
+ t.addEventListener('click',function(){t.getAttribute('aria-expanded')==='true'?close():open();});
+ if(c)c.addEventListener('click',close);
+ o.addEventListener('click',close);
+ d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
 </script>
 </body></html>
