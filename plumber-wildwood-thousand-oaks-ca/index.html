@@ -263,6 +263,15 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
   ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -314,6 +323,8 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
 <h2>Plumbing Help In Wildwood</h2>
 <p>Wildwood is the area around Wildwood Regional Park in Thousand Oaks, with addresses in the 91360 ZIP code. We take calls here for water heaters, drains, leaks, toilets and fixture repair.</p>
 <p>The Conejo Recreation and Park District operates Wildwood Neighborhood Park at 650 West Avenida de los Arboles, next to Wildwood Regional Park and Wildwood Elementary School. The regional park sits at 928 West Avenida de los Arboles.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <h2>What We Know About The Area</h2>
 <p>The park district says Wildwood Fort was built in 1967 to help sell homes in the Wildwood Homes tract, which dates part of the neighborhood to the late 1960s. Local real estate guides add that the area includes single-family homes and a townhome and condominium community bordering the regional park, with homes mostly from the 1970s and 1980s.</p>
 <p>One statistics site puts most homes in the surrounding area as built between 1970 and 1999. We treat that as an approximate range and not a fact about any one house, so we look at what is in your walls before we recommend a repair.</p>

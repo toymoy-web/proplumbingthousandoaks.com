@@ -255,6 +255,15 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
   .service-hero-early-call > a { max-inline-size: 100%; }
 }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -308,6 +317,8 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p>A supply line that splits under a sink or a valve that snaps off in your hand can put a lot of water on the floor in minutes. Callers often describe water coming out of a wall or flowing behind a refrigerator or washer with no clear shutoff.</p>
 <p>Close the small angle stop valve under the fixture first. If it will not close, or it is the part that failed, shut the main water valve and call our 24/7 line at <a href="tel:+17147508637">(714) 750-8637</a>. We replace burst supply lines and failed shutoff valves, and we can add new angle stops while the area is open so the next problem is easier to control.</p><div class="prep-cards"><div class="prep-card"><b>Close the fixture's angle stop</b><p>Turn it clockwise to stop water to just that sink or toilet.</p></div><div class="prep-card"><b>Use the main valve if it fails</b><p>If the stop is stuck or broken, close the main shutoff right away.</p></div><div class="prep-card"><b>Clear the cabinet or wall area</b><p>Empty the space under the sink so water is not soaking stored items.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Tell us what failed and whether the water is fully off.</p></div></div>
 
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Trying to stop a faucet leak?</strong><p class="body-dispatch-text">Tell us if the water comes from the spout, handle or cabinet below.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-f0" aria-labelledby="leadsmart-intake-f0-title">
 <h2 id="leadsmart-intake-f0-title">Faucet repair, replacement and new sink connections</h2>
 <p>For a kitchen or bathroom faucet repair or replacement, say if the handle is loose, a cartridge leaks or water pressure is low at just that tap. For installation, mention a touchless faucet, pot filler, new utility or laundry sink or standard kitchen or bath fixture. New supply lines can make the job different from a fixture swap.</p>
