@@ -239,6 +239,22 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
   ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="service-hero-mobile-layout">
+.service-hero-early-call { display: none; }
+@media (max-width: 600px) {
+  .service-hero-early-call { display: block; margin-block: .65rem 1rem; }
+  .service-hero-early-call > a { max-inline-size: 100%; }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -279,6 +295,8 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
 <section class="hero has-hero one"><img alt="Garbage disposal unit being installed under a kitchen sink" class="hero-bg" decoding="async" fetchpriority="high" height="900" src="/images/garbage-disposal.jpg" width="1200"/><div class="wrap">
 <div>
 <h1>Garbage Disposal Repair &amp; Installation in Thousand Oaks, CA</h1>
+<div class="service-hero-early-call"><a class="btn" href="tel:+17147508637">Call (714) 750-8637</a></div>
+<p class="service-hero-intake">When you call, tell us if the disposal hums, leaks, will not start or needs replacing.</p>
 <p class="lead">A disposal that's jammed, humming without turning, leaking underneath, or just dead - we diagnose it on-site and tell you honestly whether it's a reset, a repair, or time for a new one.</p>
 <div class="cta-row"><a class="btn" href="tel:+17147508637">☎ Call (714) 750-8637</a><a class="btn ghost" href="/plumbing-services/">See All Services</a></div>
 </div>

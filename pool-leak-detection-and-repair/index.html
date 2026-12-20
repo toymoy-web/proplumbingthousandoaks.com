@@ -231,6 +231,16 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
   ]
 }
 </script>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="service-hero-mobile-layout">
+.service-hero-early-call { display: none; }
+@media (max-width: 600px) {
+  .service-hero-early-call { display: block; margin-block: .65rem 1rem; }
+  .service-hero-early-call > a { max-inline-size: 100%; }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -271,6 +281,8 @@ footer .foot-social{display:flex;justify-content:center;align-items:center;gap:8
 <section class="hero has-hero one"><img alt="Residential pool equipment pad with pump and filter" class="hero-bg" decoding="async" fetchpriority="high" height="900" src="/images/pool-leak-detection.jpg" width="1200"/><div class="wrap">
 <div>
 <h1>Pool Leak Detection &amp; Repair in Thousand Oaks, CA</h1>
+<div class="service-hero-early-call"><a class="btn" href="tel:+17147508637">Call (714) 750-8637</a></div>
+<p class="service-hero-intake">When you call, tell us how fast the pool loses water and whether it changes when the pump runs.</p>
 <p class="lead">A pool that's losing more water than evaporation explains needs a real diagnostic, not a guess and a patch - we find the source in the shell, plumbing, or equipment pad before recommending a fix.</p>
 <div class="cta-row"><a class="btn" href="tel:+17147508637">☎ Call (714) 750-8637</a><a class="btn ghost" href="/plumbing-services/">See All Services</a></div>
 </div>
