@@ -264,6 +264,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -315,10 +329,10 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <article class="bodycopy">
 <h2>When A Leak Cannot Wait: Emergency Leak Detection</h2>
 <p>Some leaks cannot wait for a scheduled visit. Water coming through a ceiling, a meter that spins fast with every fixture off, or a wet spot spreading across a floor all call for a plumber the same day, and our 24/7 emergency line exists for exactly that.</p>
-<p>Start by closing the main shutoff valve to stop the water, then call us at <a href="tel:+17147508637">(714) 750-8637</a>. With the water off, a technician can use electronic listening gear and moisture meters to find the source without opening walls at random. If you are not sure where your shutoff is, say so on the call and we will talk you through finding it.</p><div class="prep-cards"><div class="prep-card"><b>Shut off the main</b><p>Close the main water valve, often near the meter or where the line enters the house, to stop the flow.</p></div><div class="prep-card"><b>Protect the area</b><p>Move furniture and electronics away from the wet spot and put towels or a bucket under active drips.</p></div><div class="prep-card"><b>Mind the power</b><p>If water is near outlets or the panel, stay out of the wet area and only switch off breakers you can reach on dry footing.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Tell us where the water showed up and what the meter is doing so we can plan the right detection method before we arrive.</p></div></div>
+<p>Start by closing the main shutoff valve to stop the water, then call us at <a href="tel:+17147508637">(714) 750-8637</a>. With the water off, a technician can use electronic listening gear and moisture meters to find the source without opening walls at random. If you are not sure where your shutoff is, say so on the call and we will talk you through finding it.</p><div class="prep-cards" data-dispatch-edge="end"><div class="prep-card"><b>Shut off the main</b><p>Close the main water valve, often near the meter or where the line enters the house, to stop the flow.</p></div><div class="prep-card"><b>Protect the area</b><p>Move furniture and electronics away from the wet spot and put towels or a bucket under active drips.</p></div><div class="prep-card"><b>Mind the power</b><p>If water is near outlets or the panel, stay out of the wet area and only switch off breakers you can reach on dry footing.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Tell us where the water showed up and what the meter is doing so we can plan the right detection method before we arrive.</p></div></div>
 
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-l1" aria-labelledby="leadsmart-intake-l1-title">
 <h2 id="leadsmart-intake-l1-title">Hidden leaks, pipe joints and leaking shutoff valves</h2>
 <p>Call about leak detection in a kitchen or bathroom, a hidden line in a wall or ceiling, or a leak below ground. If it is a basement or outdoor pipe that needs repair, say where water appears. A high bill or meter movement with taps off can help locate a hidden leak. A leaking shutoff valve or pipe joint can also look like a larger line problem. Listening, electronic and thermal checks are possible methods, depending on the location.</p>

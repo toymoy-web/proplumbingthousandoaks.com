@@ -272,6 +272,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -323,10 +337,10 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <article class="bodycopy">
 <h2>Emergency Sewer Backup In Thousand Oaks: Safety Checklist</h2>
 <p>Sewage coming up through a floor drain, tub or toilet is a health risk and a true emergency. Stop using water in the house right away, because every flush or washing machine cycle sends more wastewater toward the blockage.</p>
-<p>Keep children and pets out of the affected room, and do not pour bleach or chemical cleaners into a backed-up line. Call our 24/7 emergency line at <a href="tel:+17147508637">(714) 750-8637</a> and tell us how many fixtures are affected. If several drains act up at once, the blockage is usually in the main line, so we bring a camera and jetting equipment on the first trip. Repair work follows the California Plumbing Code (UPC-based).</p><div class="prep-cards"><div class="prep-card"><b>Stop all water use</b><p>No flushing, laundry or dishwasher cycles until the line is cleared.</p></div><div class="prep-card"><b>Keep people and pets away</b><p>Treat any area sewage has reached as contaminated until it is cleaned.</p></div><div class="prep-card"><b>Skip the chemicals</b><p>Bleach and drain chemicals do not fix a main line blockage and can create harmful fumes.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Tell us which fixtures are backing up so we send the right equipment.</p></div></div>
+<p>Keep children and pets out of the affected room, and do not pour bleach or chemical cleaners into a backed-up line. Call our 24/7 emergency line at <a href="tel:+17147508637">(714) 750-8637</a> and tell us how many fixtures are affected. If several drains act up at once, the blockage is usually in the main line, so we bring a camera and jetting equipment on the first trip. Repair work follows the California Plumbing Code (UPC-based).</p><div class="prep-cards" data-dispatch-edge="end"><div class="prep-card"><b>Stop all water use</b><p>No flushing, laundry or dishwasher cycles until the line is cleared.</p></div><div class="prep-card"><b>Keep people and pets away</b><p>Treat any area sewage has reached as contaminated until it is cleaned.</p></div><div class="prep-card"><b>Skip the chemicals</b><p>Bleach and drain chemicals do not fix a main line blockage and can create harmful fumes.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Tell us which fixtures are backing up so we send the right equipment.</p></div></div>
 
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Dealing with a repeat sewer problem?</strong><p class="body-dispatch-text">Mention any camera report and whether wastewater is coming back into the building.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Dealing with a repeat sewer problem?</strong><p class="body-dispatch-text">Mention any camera report and whether wastewater is coming back into the building.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
 <h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
 <p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>

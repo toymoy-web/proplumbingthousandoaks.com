@@ -274,6 +274,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -325,9 +339,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <article class="bodycopy">
 <h2>Emergency Slab Leak Response: Stop The Water First</h2>
 <p>Water seeping up through the floor, a hot spot that appeared overnight, or the sound of running water under the house is a slab leak emergency. A pressurized line under the slab keeps pushing water into the soil and the concrete, which can undermine flooring and send the water bill up within days.</p>
-<p>Close the main shutoff and call our 24/7 line. Once the supply is off, we use acoustic listening equipment to pinpoint the leak before any concrete is cut. Please do not break into the slab yourself, because gas, electrical and other water lines can sit close to the one that is leaking.</p><div class="prep-cards"><div class="prep-card"><b>Shut off the main</b><p>Close the main water valve to stop the leak from running while you wait.</p></div><div class="prep-card"><b>Keep off wet flooring</b><p>Wet tile and laminate get slippery and soaked flooring can lift. Move rugs and furniture out of the area.</p></div><div class="prep-card"><b>Photograph the damage</b><p>Take photos of the wet spot and the meter before cleanup. They help detection and any insurance claim.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Describe where the water or warm spot is and we will line up detection as soon as we can reach you.</p></div></div>
+<p>Close the main shutoff and call our 24/7 line. Once the supply is off, we use acoustic listening equipment to pinpoint the leak before any concrete is cut. Please do not break into the slab yourself, because gas, electrical and other water lines can sit close to the one that is leaking.</p><div class="prep-cards" data-dispatch-edge="end"><div class="prep-card"><b>Shut off the main</b><p>Close the main water valve to stop the leak from running while you wait.</p></div><div class="prep-card"><b>Keep off wet flooring</b><p>Wet tile and laminate get slippery and soaked flooring can lift. Move rugs and furniture out of the area.</p></div><div class="prep-card"><b>Photograph the damage</b><p>Take photos of the wet spot and the meter before cleanup. They help detection and any insurance claim.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Describe where the water or warm spot is and we will line up detection as soon as we can reach you.</p></div></div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <h2>What A Slab Leak Involves</h2>
 <h3>Why Slab Leaks Happen Here</h3>
 <p>Much of Thousand Oaks and the wider Conejo Valley sits on expansive clay soil that swells when wet and contracts in the long dry summer, and homes on sloped lots see that movement even more.</p>

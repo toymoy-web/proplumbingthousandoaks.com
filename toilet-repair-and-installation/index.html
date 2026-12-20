@@ -264,6 +264,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--choc);color:#fff;padding:10px 16px;z-index:100">Skip to main content</a>
@@ -315,10 +329,10 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <article class="bodycopy">
 <h2>Emergency Toilet Overflow Or Backup: Do This First</h2>
 <p>A toilet that is overflowing, or backing up when other fixtures run, is more than an annoyance. Water on a bathroom floor can reach the subfloor and the room below, and a backup that involves sewage is a sanitation problem.</p>
-<p>Do not flush again. Lift the tank lid, hold the flapper closed or lift the float, then turn the supply valve behind or beside the toilet clockwise. If that valve does not stop the water, close the main shutoff and call our 24/7 line at <a href="tel:+17147508637">(714) 750-8637</a>. If other drains are gurgling too, tell us, because that points to the main line.</p><div class="prep-cards"><div class="prep-card"><b>Do not flush again</b><p>Another flush on a blocked toilet only adds to the overflow.</p></div><div class="prep-card"><b>Close the supply valve</b><p>Turn the valve at the wall clockwise to stop new water entering the tank.</p></div><div class="prep-card"><b>Soak up water fast</b><p>Towels on the floor protect the subfloor and ventilation helps if sewage is involved.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Tell us if other drains are slow so we bring the right equipment.</p></div></div>
+<p>Do not flush again. Lift the tank lid, hold the flapper closed or lift the float, then turn the supply valve behind or beside the toilet clockwise. If that valve does not stop the water, close the main shutoff and call our 24/7 line at <a href="tel:+17147508637">(714) 750-8637</a>. If other drains are gurgling too, tell us, because that points to the main line.</p><div class="prep-cards" data-dispatch-edge="end"><div class="prep-card"><b>Do not flush again</b><p>Another flush on a blocked toilet only adds to the overflow.</p></div><div class="prep-card"><b>Close the supply valve</b><p>Turn the valve at the wall clockwise to stop new water entering the tank.</p></div><div class="prep-card"><b>Soak up water fast</b><p>Towels on the floor protect the subfloor and ventilation helps if sewage is involved.</p></div><div class="prep-card"><b>Call our 24/7 line</b><p>Tell us if other drains are slow so we bring the right equipment.</p></div></div>
 
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the toilet running or leaking?</strong><p class="body-dispatch-text">Say whether the problem is inside the tank, at the base or when you flush.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the toilet running or leaking?</strong><p class="body-dispatch-text">Say whether the problem is inside the tank, at the base or when you flush.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-t0" aria-labelledby="leadsmart-intake-t0-title">
 <h2 id="leadsmart-intake-t0-title">Toilet symptoms and repair parts</h2>
 <p>A toilet that will not flush, runs after flushing, bubbles or makes a new noise needs a different check than a bowl that overflows. Say whether the tank leaks, the supply line drips or water appears at the base. Ask about replacing a fill valve, flapper, flush valve or wax ring, or checking a broken flange before resetting the toilet.</p>
